@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    margin: 0px;
+    background-image: url(/imagenes/fondo-practica.png);
+   
+}
+button{
+    height: 50px;
+    width: 500px;
+    text-decoration: none;
+    font-size: large;
+    font-weight: 1000;
+    color: black;
+    text-align: center;
+    border: solid black;
+    border-width: 5px;
+    background-color: purple;
+    border-radius: 10px;
+
+
+}
+button:hover{
+    background-color: blue
+}
+
